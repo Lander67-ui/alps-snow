@@ -1,156 +1,796 @@
 {
   "date": "2026-11-29",
-  "fetchedAt": "2026-11-28T23:47:33.415Z",
+  "fetchedAt": "2026-11-29T07:41:21.835Z",
   "resorts": [
     {
       "id": "val-thorens",
       "name": "Val Thorens",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 5,
+      "confidence": "high",
+      "summary": "No new snow, but cold temps are keeping the base firm. Good groomed skiing.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 4,
+        "weather": 7.5,
+        "altitude": 2.8,
+        "trend": 6
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0.8,
+        "temperature": -2.3,
+        "avgTemp48h": -5.6,
+        "windSpeed": 9,
+        "windGusts": 14,
+        "visibility": 63000,
+        "cloudCover": 100,
+        "freezingLevel": 2980,
+        "snowDepth": 78,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": -1.2,
+        "forecastWindSpeed24h": 10,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -5,
+          "tempMax": -3,
+          "windMax": 12,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -5,
+          "tempMax": -2,
+          "windMax": 12,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 0,
+          "windMax": 10,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 5,
+          "snowfall": 0.6,
+          "tempMin": -3,
+          "tempMax": 0,
+          "windMax": 12,
+          "summary": "Cold & dry",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "courchevel",
       "name": "Courchevel",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 3.6,
+      "confidence": "high",
+      "summary": "Not great — no fresh snow in days and conditions are below average.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 2,
+        "weather": 6.5,
+        "altitude": 1.9,
+        "trend": 5
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0.8,
+        "temperature": 0.1,
+        "avgTemp48h": -2.4,
+        "windSpeed": 10,
+        "windGusts": 8,
+        "visibility": 52740,
+        "cloudCover": 100,
+        "freezingLevel": 2940,
+        "snowDepth": 21,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 2.8,
+        "forecastWindSpeed24h": 11,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 1,
+          "windMax": 11,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 3,
+          "windMax": 12,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 5,
+          "windMax": 12,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 2,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 3,
+          "windMax": 11,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "meribel",
       "name": "Méribel",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 3.6,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 1.5,
+        "weather": 7.5,
+        "altitude": 1.9,
+        "trend": 5
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0.6,
+        "temperature": -1.6,
+        "avgTemp48h": -3.2,
+        "windSpeed": 12,
+        "windGusts": 13,
+        "visibility": 43140,
+        "cloudCover": 100,
+        "freezingLevel": 2930,
+        "snowDepth": 9,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 3.5,
+        "forecastWindSpeed24h": 12,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 2,
+          "windMax": 9,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -3,
+          "tempMax": 3,
+          "windMax": 12,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 5,
+          "windMax": 12,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 2,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 4,
+          "windMax": 11,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "la-plagne",
       "name": "La Plagne",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 4.1,
+      "confidence": "high",
+      "summary": "Mixed conditions. Check the details before heading out.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 2.8,
+        "weather": 6.5,
+        "altitude": 1.9,
+        "trend": 6
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0.1,
+        "temperature": -0.6,
+        "avgTemp48h": -3.7,
+        "windSpeed": 3,
+        "windGusts": 5,
+        "visibility": 63300,
+        "cloudCover": 100,
+        "freezingLevel": 2900,
+        "snowDepth": 71,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 1.7,
+        "forecastWindSpeed24h": 7,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 0,
+          "windMax": 8,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 1,
+          "windMax": 8,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 3,
+          "windMax": 8,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 2,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 2,
+          "windMax": 9,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "les-arcs",
       "name": "Les Arcs",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 3.9,
+      "confidence": "high",
+      "summary": "Not great — no fresh snow in days and conditions are below average.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 2.5,
+        "weather": 6.5,
+        "altitude": 1.9,
+        "trend": 6
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0.4,
+        "temperature": -0.7,
+        "avgTemp48h": -2.6,
+        "windSpeed": 10,
+        "windGusts": 15,
+        "visibility": 49340,
+        "cloudCover": 99,
+        "freezingLevel": 2950,
+        "snowDepth": 60,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 2.7,
+        "forecastWindSpeed24h": 10,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 0,
+          "windMax": 9,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 3,
+          "windMax": 9,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 4,
+          "windMax": 10,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 2,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 3,
+          "windMax": 10,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "tignes",
       "name": "Tignes",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 4.5,
+      "confidence": "high",
+      "summary": "Mixed conditions. Check the details before heading out.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 3.3,
+        "weather": 7.5,
+        "altitude": 1.9,
+        "trend": 6
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0,
+        "temperature": -1.8,
+        "avgTemp48h": -4.4,
+        "windSpeed": 16,
+        "windGusts": 21,
+        "visibility": 50680,
+        "cloudCover": 97,
+        "freezingLevel": 2870,
+        "snowDepth": 115,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 0.2,
+        "forecastWindSpeed24h": 17,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -3,
+          "tempMax": -1,
+          "windMax": 10,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -3,
+          "tempMax": 1,
+          "windMax": 11,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 3,
+          "windMax": 8,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 2,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 1,
+          "windMax": 12,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "val-disere",
       "name": "Val d'Isère",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 6.5,
+      "confidence": "high",
+      "summary": "No new snow, but cold temps are keeping the base firm. Good groomed skiing.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 4.3,
+        "weather": 8.5,
+        "altitude": 10,
+        "trend": 6
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0.1,
+        "temperature": -6.9,
+        "avgTemp48h": -8.2,
+        "windSpeed": 3,
+        "windGusts": 5,
+        "visibility": 26220,
+        "cloudCover": 91,
+        "freezingLevel": 1700,
+        "snowDepth": 116,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": -2.2,
+        "forecastWindSpeed24h": 3,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -6,
+          "tempMax": -2,
+          "windMax": 4,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -11,
+          "tempMax": -4,
+          "windMax": 5,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -6,
+          "tempMax": 0,
+          "windMax": 10,
+          "summary": "Cold & dry",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 2,
+          "snowfall": 0.2,
+          "tempMin": -4,
+          "tempMax": 0,
+          "windMax": 10,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "alpe-dhuez",
       "name": "Alpe d'Huez",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 3,
+      "confidence": "high",
+      "summary": "Not great — no fresh snow in days and conditions are below average.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 1.8,
+        "weather": 6.5,
+        "altitude": 1.9,
+        "trend": 2
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0.2,
+        "temperature": 1.7,
+        "avgTemp48h": -0.5,
+        "windSpeed": 8,
+        "windGusts": 16,
+        "visibility": 66460,
+        "cloudCover": 100,
+        "freezingLevel": 2980,
+        "snowDepth": 72,
+        "snowfallForecast24h": 0.1,
+        "snowfallForecast48h": 0.1,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 2.9,
+        "forecastWindSpeed24h": 8,
+        "forecastRain24h": true,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 2,
+          "snowfall": 0.1,
+          "tempMin": -1,
+          "tempMax": 1,
+          "windMax": 5,
+          "summary": "Rain risk",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 2,
+          "windMax": 10,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 4,
+          "windMax": 14,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 2,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 3,
+          "windMax": 17,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "les-deux-alpes",
       "name": "Les 2 Alpes",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 3.3,
+      "confidence": "high",
+      "summary": "Not great — no fresh snow in days and conditions are below average.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 1.5,
+        "weather": 6.5,
+        "altitude": 1.9,
+        "trend": 5
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0.3,
+        "temperature": 0.1,
+        "avgTemp48h": -1.8,
+        "windSpeed": 8,
+        "windGusts": 6,
+        "visibility": 48800,
+        "cloudCover": 100,
+        "freezingLevel": 2990,
+        "snowDepth": 9,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 3,
+        "forecastWindSpeed24h": 8,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 2,
+          "windMax": 6,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 4,
+          "windMax": 9,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 6,
+          "windMax": 10,
+          "summary": "Warm",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 5,
+          "windMax": 9,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
     },
     {
       "id": "chamonix",
       "name": "Chamonix Mont-Blanc",
-      "totalScore": 0,
-      "confidence": "low",
-      "summary": "Data unavailable — API error.",
+      "totalScore": 3.3,
+      "confidence": "high",
+      "summary": "Not great — no fresh snow in days and conditions are below average.",
       "subScores": {
-        "snow": 0,
-        "weather": 0,
-        "altitude": 0,
-        "trend": 0
+        "snow": 1.5,
+        "weather": 6.5,
+        "altitude": 1.9,
+        "trend": 5
       },
-      "forecast": [],
-      "error": "fetch failed"
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 2.9,
+        "temperature": 3.5,
+        "avgTemp48h": -1,
+        "windSpeed": 7,
+        "windGusts": 14,
+        "visibility": 54600,
+        "cloudCover": 100,
+        "freezingLevel": 2890,
+        "snowDepth": 54,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 3.8,
+        "forecastWindSpeed24h": 7,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-11-30",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 2,
+          "windMax": 8,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-01",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 2,
+          "windMax": 6,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-02",
+          "estimatedScore": 2,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 4,
+          "windMax": 10,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-03",
+          "estimatedScore": 2,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 3,
+          "windMax": 7,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
     }
   ]
 }
