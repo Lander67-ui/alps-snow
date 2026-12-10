@@ -1,0 +1,796 @@
+{
+  "date": "2026-12-11",
+  "fetchedAt": "2026-12-10T23:03:42.614Z",
+  "resorts": [
+    {
+      "id": "val-thorens",
+      "name": "Val Thorens",
+      "totalScore": 8,
+      "confidence": "high",
+      "summary": "Light overnight snowfall (6.6cm). Top-ups on a solid base.",
+      "subScores": {
+        "snow": 8,
+        "weather": 8,
+        "altitude": 9.1,
+        "trend": 7
+      },
+      "rawData": {
+        "freshSnow24h": 6.6,
+        "freshSnow48h": 6.8,
+        "freshSnow72h": 6.8,
+        "temperature": -5.2,
+        "avgTemp48h": -5,
+        "windSpeed": 17,
+        "windGusts": 39,
+        "visibility": 900,
+        "cloudCover": 100,
+        "freezingLevel": 2240,
+        "snowDepth": 68,
+        "snowfallForecast24h": 8.3,
+        "snowfallForecast48h": 8.3,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 1.4,
+        "forecastMaxTemp48h": -5.2,
+        "forecastWindSpeed24h": 33,
+        "forecastRain24h": false,
+        "weatherCode": 73,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -10,
+          "tempMax": -6,
+          "windMax": 18,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5.5,
+          "snowfall": 2.9,
+          "tempMin": -6,
+          "tempMax": -4,
+          "windMax": 31,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 5,
+          "snowfall": 1.2,
+          "tempMin": -6,
+          "tempMax": -2,
+          "windMax": 35,
+          "summary": "Cold & dry",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 4,
+          "windMax": 16,
+          "summary": "Mild",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "courchevel",
+      "name": "Courchevel",
+      "totalScore": 4.1,
+      "confidence": "high",
+      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "subScores": {
+        "snow": 0,
+        "weather": 7,
+        "altitude": 7.5,
+        "trend": 8
+      },
+      "rawData": {
+        "freshSnow24h": 8.7,
+        "freshSnow48h": 9,
+        "freshSnow72h": 9,
+        "temperature": -1.5,
+        "avgTemp48h": -1.2,
+        "windSpeed": 5,
+        "windGusts": 23,
+        "visibility": 980,
+        "cloudCover": 100,
+        "freezingLevel": 1700,
+        "snowDepth": 22,
+        "snowfallForecast24h": 10.4,
+        "snowfallForecast48h": 10.4,
+        "rainDetected24h": true,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 2.2,
+        "forecastMaxTemp48h": -1.5,
+        "forecastWindSpeed24h": 19,
+        "forecastRain24h": false,
+        "weatherCode": 75,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -7,
+          "tempMax": -3,
+          "windMax": 8,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5,
+          "snowfall": 1.3,
+          "tempMin": -4,
+          "tempMax": 0,
+          "windMax": 12,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 2,
+          "snowfall": 1.1,
+          "tempMin": -1,
+          "tempMax": 1,
+          "windMax": 9,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 6,
+          "windMax": 11,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "meribel",
+      "name": "Méribel",
+      "totalScore": 3.6,
+      "confidence": "high",
+      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "subScores": {
+        "snow": 0,
+        "weather": 6,
+        "altitude": 6.9,
+        "trend": 7
+      },
+      "rawData": {
+        "freshSnow24h": 6.7,
+        "freshSnow48h": 6.9,
+        "freshSnow72h": 6.9,
+        "temperature": -0.7,
+        "avgTemp48h": -0.5,
+        "windSpeed": 3,
+        "windGusts": 8,
+        "visibility": 980,
+        "cloudCover": 100,
+        "freezingLevel": 1710,
+        "snowDepth": 7,
+        "snowfallForecast24h": 9.5,
+        "snowfallForecast48h": 9.5,
+        "rainDetected24h": true,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 1.8,
+        "forecastMaxTemp48h": -0.7,
+        "forecastWindSpeed24h": 16,
+        "forecastRain24h": false,
+        "weatherCode": 73,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -7,
+          "tempMax": -2,
+          "windMax": 9,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5,
+          "snowfall": 1.3,
+          "tempMin": -3,
+          "tempMax": 0,
+          "windMax": 12,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 2,
+          "snowfall": 1.1,
+          "tempMin": -1,
+          "tempMax": 1,
+          "windMax": 9,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 7,
+          "windMax": 11,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "la-plagne",
+      "name": "La Plagne",
+      "totalScore": 7.4,
+      "confidence": "high",
+      "summary": "Light overnight snowfall (8.2cm). Top-ups on a solid base.",
+      "subScores": {
+        "snow": 7.8,
+        "weather": 7,
+        "altitude": 7.2,
+        "trend": 7
+      },
+      "rawData": {
+        "freshSnow24h": 8.2,
+        "freshSnow48h": 8.4,
+        "freshSnow72h": 8.4,
+        "temperature": -1.9,
+        "avgTemp48h": -1.9,
+        "windSpeed": 13,
+        "windGusts": 38,
+        "visibility": 980,
+        "cloudCover": 100,
+        "freezingLevel": 1880,
+        "snowDepth": 69,
+        "snowfallForecast24h": 8.1,
+        "snowfallForecast48h": 8.1,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 1.8,
+        "forecastMaxTemp48h": -1.9,
+        "forecastWindSpeed24h": 18,
+        "forecastRain24h": false,
+        "weatherCode": 73,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -8,
+          "tempMax": -4,
+          "windMax": 8,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5.5,
+          "snowfall": 2.1,
+          "tempMin": -5,
+          "tempMax": -2,
+          "windMax": 9,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 5,
+          "snowfall": 1.8,
+          "tempMin": -2,
+          "tempMax": -1,
+          "windMax": 9,
+          "summary": "Cold & dry",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 8,
+          "windMax": 9,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "les-arcs",
+      "name": "Les Arcs",
+      "totalScore": 3.6,
+      "confidence": "high",
+      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "subScores": {
+        "snow": 0,
+        "weather": 6,
+        "altitude": 7.1,
+        "trend": 7
+      },
+      "rawData": {
+        "freshSnow24h": 9.3,
+        "freshSnow48h": 9.5,
+        "freshSnow72h": 9.5,
+        "temperature": -1.5,
+        "avgTemp48h": -1.1,
+        "windSpeed": 21,
+        "windGusts": 56,
+        "visibility": 860,
+        "cloudCover": 100,
+        "freezingLevel": 1840,
+        "snowDepth": 63,
+        "snowfallForecast24h": 9.2,
+        "snowfallForecast48h": 9.2,
+        "rainDetected24h": true,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 2.1,
+        "forecastMaxTemp48h": -1.5,
+        "forecastWindSpeed24h": 23,
+        "forecastRain24h": false,
+        "weatherCode": 73,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -7,
+          "tempMax": -3,
+          "windMax": 9,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5,
+          "snowfall": 1.1,
+          "tempMin": -7,
+          "tempMax": -1,
+          "windMax": 8,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 5,
+          "snowfall": 1.6,
+          "tempMin": -2,
+          "tempMax": 0,
+          "windMax": 10,
+          "summary": "Cold & dry",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 6,
+          "windMax": 7,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "tignes",
+      "name": "Tignes",
+      "totalScore": 3.9,
+      "confidence": "high",
+      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "subScores": {
+        "snow": 0.3,
+        "weather": 7,
+        "altitude": 6.6,
+        "trend": 7
+      },
+      "rawData": {
+        "freshSnow24h": 6.6,
+        "freshSnow48h": 6.6,
+        "freshSnow72h": 6.6,
+        "temperature": -1.9,
+        "avgTemp48h": -2.1,
+        "windSpeed": 6,
+        "windGusts": 13,
+        "visibility": 960,
+        "cloudCover": 100,
+        "freezingLevel": 2040,
+        "snowDepth": 104,
+        "snowfallForecast24h": 8.8,
+        "snowfallForecast48h": 8.8,
+        "rainDetected24h": true,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 1.4,
+        "forecastMaxTemp48h": -1.8,
+        "forecastWindSpeed24h": 21,
+        "forecastRain24h": false,
+        "weatherCode": 73,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -9,
+          "tempMax": -6,
+          "windMax": 12,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5.5,
+          "snowfall": 2.1,
+          "tempMin": -7,
+          "tempMax": -1,
+          "windMax": 21,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 2,
+          "snowfall": 1.8,
+          "tempMin": -2,
+          "tempMax": 0,
+          "windMax": 24,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 7,
+          "windMax": 8,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "val-disere",
+      "name": "Val d'Isère",
+      "totalScore": 7.7,
+      "confidence": "high",
+      "summary": "Light overnight snowfall (5.2cm). Top-ups on a solid base.",
+      "subScores": {
+        "snow": 8.3,
+        "weather": 7,
+        "altitude": 8,
+        "trend": 7
+      },
+      "rawData": {
+        "freshSnow24h": 5.2,
+        "freshSnow48h": 5.2,
+        "freshSnow72h": 5.2,
+        "temperature": -2.6,
+        "avgTemp48h": -3,
+        "windSpeed": 11,
+        "windGusts": 17,
+        "visibility": 500,
+        "cloudCover": 100,
+        "freezingLevel": 2000,
+        "snowDepth": 101,
+        "snowfallForecast24h": 6.2,
+        "snowfallForecast48h": 6.2,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 1.1,
+        "forecastMaxTemp48h": -2.6,
+        "forecastWindSpeed24h": 25,
+        "forecastRain24h": false,
+        "weatherCode": 86,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -11,
+          "tempMax": -6,
+          "windMax": 11,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5,
+          "snowfall": 0.9,
+          "tempMin": -7,
+          "tempMax": -2,
+          "windMax": 23,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 2,
+          "snowfall": 1.5,
+          "tempMin": -2,
+          "tempMax": -1,
+          "windMax": 28,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 6,
+          "windMax": 10,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "alpe-dhuez",
+      "name": "Alpe d'Huez",
+      "totalScore": 3.6,
+      "confidence": "high",
+      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "subScores": {
+        "snow": 0,
+        "weather": 6,
+        "altitude": 6.9,
+        "trend": 7
+      },
+      "rawData": {
+        "freshSnow24h": 7.5,
+        "freshSnow48h": 7.5,
+        "freshSnow72h": 7.5,
+        "temperature": -2.3,
+        "avgTemp48h": -0.2,
+        "windSpeed": 28,
+        "windGusts": 66,
+        "visibility": 880,
+        "cloudCover": 100,
+        "freezingLevel": 2010,
+        "snowDepth": 58,
+        "snowfallForecast24h": 9.9,
+        "snowfallForecast48h": 9.9,
+        "rainDetected24h": true,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 2.3,
+        "forecastMaxTemp48h": -1.9,
+        "forecastWindSpeed24h": 46,
+        "forecastRain24h": false,
+        "weatherCode": 73,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -5,
+          "tempMax": -2,
+          "windMax": 29,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5,
+          "snowfall": 1.8,
+          "tempMin": -3,
+          "tempMax": 0,
+          "windMax": 19,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 2,
+          "snowfall": 2.7,
+          "tempMin": -2,
+          "tempMax": 2,
+          "windMax": 25,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 2,
+          "tempMax": 7,
+          "windMax": 22,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "les-deux-alpes",
+      "name": "Les 2 Alpes",
+      "totalScore": 3.6,
+      "confidence": "high",
+      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "subScores": {
+        "snow": 0,
+        "weather": 6,
+        "altitude": 6.3,
+        "trend": 8
+      },
+      "rawData": {
+        "freshSnow24h": 5,
+        "freshSnow48h": 5,
+        "freshSnow72h": 5,
+        "temperature": -0.4,
+        "avgTemp48h": 0.4,
+        "windSpeed": 3,
+        "windGusts": 19,
+        "visibility": 680,
+        "cloudCover": 100,
+        "freezingLevel": 1770,
+        "snowDepth": 3,
+        "snowfallForecast24h": 10.6,
+        "snowfallForecast48h": 10.6,
+        "rainDetected24h": true,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 1.7,
+        "forecastMaxTemp48h": -0.3,
+        "forecastWindSpeed24h": 21,
+        "forecastRain24h": false,
+        "weatherCode": 73,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -5,
+          "tempMax": -1,
+          "windMax": 11,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 2,
+          "snowfall": 0.7,
+          "tempMin": -3,
+          "tempMax": 2,
+          "windMax": 12,
+          "summary": "Rain risk",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 2,
+          "snowfall": 0.9,
+          "tempMin": -3,
+          "tempMax": 3,
+          "windMax": 7,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 3,
+          "tempMax": 8,
+          "windMax": 10,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "chamonix",
+      "name": "Chamonix Mont-Blanc",
+      "totalScore": 7.9,
+      "confidence": "high",
+      "summary": "Fresh powder! 10cm overnight. Get on the slopes early.",
+      "subScores": {
+        "snow": 8.5,
+        "weather": 7,
+        "altitude": 7.4,
+        "trend": 8
+      },
+      "rawData": {
+        "freshSnow24h": 10,
+        "freshSnow48h": 12,
+        "freshSnow72h": 12,
+        "temperature": -1.7,
+        "avgTemp48h": -0.7,
+        "windSpeed": 15,
+        "windGusts": 29,
+        "visibility": 420,
+        "cloudCover": 100,
+        "freezingLevel": 1760,
+        "snowDepth": 64,
+        "snowfallForecast24h": 10.8,
+        "snowfallForecast48h": 10.8,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 2.2,
+        "forecastMaxTemp48h": -1.7,
+        "forecastWindSpeed24h": 16,
+        "forecastRain24h": false,
+        "weatherCode": 73,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-12",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -6,
+          "tempMax": -3,
+          "windMax": 8,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-13",
+          "estimatedScore": 5,
+          "snowfall": 1.2,
+          "tempMin": -6,
+          "tempMax": -2,
+          "windMax": 9,
+          "summary": "Cold & dry",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-14",
+          "estimatedScore": 6.5,
+          "snowfall": 6.3,
+          "tempMin": -3,
+          "tempMax": 1,
+          "windMax": 9,
+          "summary": "Light snow",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 6,
+          "windMax": 7,
+          "summary": "Warm",
+          "confidence": "estimate"
+        }
+      ]
+    }
+  ]
+}
