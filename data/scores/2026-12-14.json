@@ -1,0 +1,796 @@
+{
+  "date": "2026-12-14",
+  "fetchedAt": "2026-12-14T14:28:41.062Z",
+  "resorts": [
+    {
+      "id": "val-thorens",
+      "name": "Val Thorens",
+      "totalScore": 6.1,
+      "confidence": "high",
+      "summary": "No new snow, but cold temps are keeping the base firm. Good groomed skiing.",
+      "subScores": {
+        "snow": 4,
+        "weather": 9,
+        "altitude": 8.5,
+        "trend": 5
+      },
+      "rawData": {
+        "freshSnow24h": 0.4,
+        "freshSnow48h": 0.4,
+        "freshSnow72h": 0.4,
+        "temperature": -4.1,
+        "avgTemp48h": -6.2,
+        "windSpeed": 13,
+        "windGusts": 31,
+        "visibility": 3540,
+        "cloudCover": 10,
+        "freezingLevel": 2320,
+        "snowDepth": 77,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 4.1,
+        "forecastWindSpeed24h": 14,
+        "forecastRain24h": false,
+        "weatherCode": 1,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 4,
+          "windMax": 11,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 3,
+          "windMax": 16,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -4,
+          "tempMax": 1,
+          "windMax": 25,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 5,
+          "snowfall": 0.7,
+          "tempMin": -5,
+          "tempMax": -4,
+          "windMax": 26,
+          "summary": "Cold & dry",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "courchevel",
+      "name": "Courchevel",
+      "totalScore": 4.1,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
+      "subScores": {
+        "snow": 2,
+        "weather": 8,
+        "altitude": 3.9,
+        "trend": 4
+      },
+      "rawData": {
+        "freshSnow24h": 1.4,
+        "freshSnow48h": 1.4,
+        "freshSnow72h": 1.4,
+        "temperature": 1,
+        "avgTemp48h": -2,
+        "windSpeed": 4,
+        "windGusts": 12,
+        "visibility": 24660,
+        "cloudCover": 22,
+        "freezingLevel": 2060,
+        "snowDepth": 21,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 7.4,
+        "forecastWindSpeed24h": 8,
+        "forecastRain24h": false,
+        "weatherCode": 1,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 8,
+          "windMax": 8,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 2,
+          "tempMax": 6,
+          "windMax": 10,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 3,
+          "windMax": 12,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 2,
+          "windMax": 13,
+          "summary": "Mild",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "meribel",
+      "name": "Méribel",
+      "totalScore": 3.9,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
+      "subScores": {
+        "snow": 1.5,
+        "weather": 8,
+        "altitude": 4.2,
+        "trend": 4
+      },
+      "rawData": {
+        "freshSnow24h": 0.9,
+        "freshSnow48h": 0.9,
+        "freshSnow72h": 0.9,
+        "temperature": 1.9,
+        "avgTemp48h": -1.4,
+        "windSpeed": 3,
+        "windGusts": 8,
+        "visibility": 24660,
+        "cloudCover": 15,
+        "freezingLevel": 1980,
+        "snowDepth": 2,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 7.9,
+        "forecastWindSpeed24h": 8,
+        "forecastRain24h": false,
+        "weatherCode": 1,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 8,
+          "windMax": 8,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 2,
+          "tempMax": 7,
+          "windMax": 12,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 3,
+          "windMax": 12,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 3,
+          "windMax": 13,
+          "summary": "Mild",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "la-plagne",
+      "name": "La Plagne",
+      "totalScore": 4.9,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
+      "subScores": {
+        "snow": 2.8,
+        "weather": 7.5,
+        "altitude": 6.5,
+        "trend": 5
+      },
+      "rawData": {
+        "freshSnow24h": 0.6,
+        "freshSnow48h": 0.6,
+        "freshSnow72h": 0.6,
+        "temperature": -0.9,
+        "avgTemp48h": -3,
+        "windSpeed": 2,
+        "windGusts": 23,
+        "visibility": 24660,
+        "cloudCover": 30,
+        "freezingLevel": 1950,
+        "snowDepth": 86,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 6.9,
+        "forecastWindSpeed24h": 8,
+        "forecastRain24h": false,
+        "weatherCode": 1,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 6,
+          "windMax": 9,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 4,
+          "tempMax": 7,
+          "windMax": 9,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 5,
+          "windMax": 15,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 1,
+          "windMax": 16,
+          "summary": "Mild",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "les-arcs",
+      "name": "Les Arcs",
+      "totalScore": 4.6,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
+      "subScores": {
+        "snow": 2.5,
+        "weather": 8,
+        "altitude": 5.5,
+        "trend": 4
+      },
+      "rawData": {
+        "freshSnow24h": 0.9,
+        "freshSnow48h": 0.9,
+        "freshSnow72h": 0.9,
+        "temperature": 0,
+        "avgTemp48h": -2.3,
+        "windSpeed": 7,
+        "windGusts": 22,
+        "visibility": 2440,
+        "cloudCover": 6,
+        "freezingLevel": 2000,
+        "snowDepth": 76,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 7.2,
+        "forecastWindSpeed24h": 9,
+        "forecastRain24h": false,
+        "weatherCode": 1,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 7,
+          "windMax": 8,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 3,
+          "tempMax": 7,
+          "windMax": 9,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 3,
+          "windMax": 13,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -1,
+          "tempMax": 2,
+          "windMax": 14,
+          "summary": "Mild",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "tignes",
+      "name": "Tignes",
+      "totalScore": 5.5,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
+      "subScores": {
+        "snow": 3.3,
+        "weather": 9,
+        "altitude": 6.6,
+        "trend": 5
+      },
+      "rawData": {
+        "freshSnow24h": 0.2,
+        "freshSnow48h": 0.2,
+        "freshSnow72h": 0.2,
+        "temperature": -1.9,
+        "avgTemp48h": -4,
+        "windSpeed": 4,
+        "windGusts": 7,
+        "visibility": 77240,
+        "cloudCover": 25,
+        "freezingLevel": 2040,
+        "snowDepth": 140,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 6.3,
+        "forecastWindSpeed24h": 10,
+        "forecastRain24h": false,
+        "weatherCode": 1,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 6,
+          "windMax": 11,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 3,
+          "tempMax": 6,
+          "windMax": 13,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 3,
+          "windMax": 20,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 2,
+          "snowfall": 0.9,
+          "tempMin": -2,
+          "tempMax": -1,
+          "windMax": 19,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "val-disere",
+      "name": "Val d'Isère",
+      "totalScore": 5.8,
+      "confidence": "high",
+      "summary": "No new snow, but cold temps are keeping the base firm. Good groomed skiing.",
+      "subScores": {
+        "snow": 4.3,
+        "weather": 7.5,
+        "altitude": 8.1,
+        "trend": 5
+      },
+      "rawData": {
+        "freshSnow24h": 0.1,
+        "freshSnow48h": 0.1,
+        "freshSnow72h": 0.1,
+        "temperature": -2.7,
+        "avgTemp48h": -5.6,
+        "windSpeed": 3,
+        "windGusts": 7,
+        "visibility": 53300,
+        "cloudCover": 99,
+        "freezingLevel": 1990,
+        "snowDepth": 139,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 5,
+        "forecastWindSpeed24h": 7,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -5,
+          "tempMax": 5,
+          "windMax": 6,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -3,
+          "tempMax": 3,
+          "windMax": 8,
+          "summary": "Mild",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 2,
+          "snowfall": 0.1,
+          "tempMin": -6,
+          "tempMax": -2,
+          "windMax": 14,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 5.5,
+          "snowfall": 3.7,
+          "tempMin": -3,
+          "tempMax": -2,
+          "windMax": 15,
+          "summary": "Cold & dry",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "alpe-dhuez",
+      "name": "Alpe d'Huez",
+      "totalScore": 3.7,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
+      "subScores": {
+        "snow": 2.8,
+        "weather": 5.5,
+        "altitude": 2.8,
+        "trend": 4
+      },
+      "rawData": {
+        "freshSnow24h": 0.3,
+        "freshSnow48h": 0.3,
+        "freshSnow72h": 0.3,
+        "temperature": 0.6,
+        "avgTemp48h": -1.5,
+        "windSpeed": 18,
+        "windGusts": 56,
+        "visibility": 1440,
+        "cloudCover": 66,
+        "freezingLevel": 2480,
+        "snowDepth": 63,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 7.4,
+        "forecastWindSpeed24h": 18,
+        "forecastRain24h": false,
+        "weatherCode": 2,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 4,
+          "tempMax": 7,
+          "windMax": 14,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 3,
+          "tempMax": 6,
+          "windMax": 15,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 3,
+          "windMax": 11,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 2,
+          "snowfall": 1.6,
+          "tempMin": -2,
+          "tempMax": 1,
+          "windMax": 11,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "les-deux-alpes",
+      "name": "Les 2 Alpes",
+      "totalScore": 2.9,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
+      "subScores": {
+        "snow": 0.5,
+        "weather": 6.5,
+        "altitude": 2.9,
+        "trend": 4
+      },
+      "rawData": {
+        "freshSnow24h": 0,
+        "freshSnow48h": 0,
+        "freshSnow72h": 0,
+        "temperature": 2.6,
+        "avgTemp48h": -0.7,
+        "windSpeed": 12,
+        "windGusts": 27,
+        "visibility": 2740,
+        "cloudCover": 100,
+        "freezingLevel": 2160,
+        "snowDepth": 0,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 8.8,
+        "forecastWindSpeed24h": 12,
+        "forecastRain24h": false,
+        "weatherCode": 3,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 3,
+          "tempMax": 9,
+          "windMax": 10,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 4,
+          "tempMax": 9,
+          "windMax": 9,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 1,
+          "tempMax": 5,
+          "windMax": 13,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 2,
+          "snowfall": 0.9,
+          "tempMin": -1,
+          "tempMax": 3,
+          "windMax": 15,
+          "summary": "Rain risk",
+          "confidence": "estimate"
+        }
+      ]
+    },
+    {
+      "id": "chamonix",
+      "name": "Chamonix Mont-Blanc",
+      "totalScore": 4.9,
+      "confidence": "high",
+      "summary": "Warming trend ahead. Enjoy today — conditions may deteriorate soon.",
+      "subScores": {
+        "snow": 5.5,
+        "weather": 5.5,
+        "altitude": 3.2,
+        "trend": 4
+      },
+      "rawData": {
+        "freshSnow24h": 3.1,
+        "freshSnow48h": 3.1,
+        "freshSnow72h": 3.1,
+        "temperature": 1.4,
+        "avgTemp48h": -1.4,
+        "windSpeed": 3,
+        "windGusts": 7,
+        "visibility": 1720,
+        "cloudCover": 52,
+        "freezingLevel": 2220,
+        "snowDepth": 74,
+        "snowfallForecast24h": 0,
+        "snowfallForecast48h": 0,
+        "rainDetected24h": false,
+        "rainDetected48h": false,
+        "rainDetected72h": false,
+        "activeSnowfallRate": 0,
+        "forecastMaxTemp48h": 7.7,
+        "forecastWindSpeed24h": 8,
+        "forecastRain24h": false,
+        "weatherCode": 2,
+        "dataCompleteness": 1
+      },
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 3,
+          "tempMax": 7,
+          "windMax": 8,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-16",
+          "estimatedScore": 3.5,
+          "snowfall": 0,
+          "tempMin": 2,
+          "tempMax": 8,
+          "windMax": 8,
+          "summary": "Warm",
+          "confidence": "reliable"
+        },
+        {
+          "date": "2026-12-17",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": -2,
+          "tempMax": 2,
+          "windMax": 11,
+          "summary": "Mild",
+          "confidence": "estimate"
+        },
+        {
+          "date": "2026-12-18",
+          "estimatedScore": 5,
+          "snowfall": 0,
+          "tempMin": 0,
+          "tempMax": 4,
+          "windMax": 11,
+          "summary": "Mild",
+          "confidence": "estimate"
+        }
+      ]
+    }
+  ]
+}
