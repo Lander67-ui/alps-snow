@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-15",
+  "fetchedAt": "2026-12-15T14:09:05.022Z",
+  "resorts": [
+    {
+      "id": "val-thorens",
+      "name": "Val Thorens",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for val-thorens: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
+    },
+    {
+      "id": "courchevel",
+      "name": "Courchevel",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for courchevel: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
+    },
+    {
+      "id": "meribel",
+      "name": "Méribel",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for meribel: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+    },
+    {
+      "id": "la-plagne",
+      "name": "La Plagne",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for la-plagne: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
+    },
+    {
+      "id": "les-arcs",
+      "name": "Les Arcs",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for les-arcs: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+    },
+    {
+      "id": "tignes",
+      "name": "Tignes",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for tignes: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+    },
+    {
+      "id": "val-disere",
+      "name": "Val d'Isère",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for val-disere: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+    },
+    {
+      "id": "alpe-dhuez",
+      "name": "Alpe d'Huez",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for alpe-dhuez: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+    },
+    {
+      "id": "les-deux-alpes",
+      "name": "Les 2 Alpes",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for les-deux-alpes: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+    },
+    {
+      "id": "chamonix",
+      "name": "Chamonix Mont-Blanc",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
+      "subScores": {
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
+      },
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for chamonix: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
+    }
+  ]
+}
