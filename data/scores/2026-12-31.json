@@ -1,796 +1,156 @@
 {
   "date": "2026-12-31",
-  "fetchedAt": "2026-12-31T06:46:22.771Z",
+  "fetchedAt": "2026-12-31T19:58:58.722Z",
   "resorts": [
     {
       "id": "val-thorens",
       "name": "Val Thorens",
-      "totalScore": 8,
-      "confidence": "high",
-      "summary": "Light overnight snowfall (8.6cm). Top-ups on a solid base.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
-        "snow": 8,
-        "weather": 7,
-        "altitude": 9.5,
-        "trend": 8
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 8.6,
-        "freshSnow48h": 8.6,
-        "freshSnow72h": 8.6,
-        "temperature": -6.1,
-        "avgTemp48h": -2.4,
-        "windSpeed": 29,
-        "windGusts": 55,
-        "visibility": 880,
-        "cloudCover": 100,
-        "freezingLevel": 2180,
-        "snowDepth": 84,
-        "snowfallForecast24h": 13.6,
-        "snowfallForecast48h": 52.5,
-        "rainDetected24h": false,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.7,
-        "forecastMaxTemp48h": -4,
-        "forecastWindSpeed24h": 33,
-        "forecastRain24h": false,
-        "weatherCode": 71,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 27.2,
-          "tempMin": -13,
-          "tempMax": -6,
-          "windMax": 44,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 37.1,
-          "tempMin": -13,
-          "tempMax": -4,
-          "windMax": 31,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 6.5,
-          "snowfall": 7.3,
-          "tempMin": -16,
-          "tempMax": -13,
-          "windMax": 31,
-          "summary": "Light snow",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0.4,
-          "tempMin": -16,
-          "tempMax": -9,
-          "windMax": 23,
-          "summary": "Very cold",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for val-thorens: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
     },
     {
       "id": "courchevel",
       "name": "Courchevel",
-      "totalScore": 3.8,
-      "confidence": "high",
-      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
         "snow": 0,
-        "weather": 6.5,
-        "altitude": 6.2,
-        "trend": 8
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 5.3,
-        "freshSnow48h": 5.3,
-        "freshSnow72h": 5.3,
-        "temperature": -0.5,
-        "avgTemp48h": 1.2,
-        "windSpeed": 6,
-        "windGusts": 30,
-        "visibility": 2660,
-        "cloudCover": 100,
-        "freezingLevel": 1830,
-        "snowDepth": 24,
-        "snowfallForecast24h": 12.2,
-        "snowfallForecast48h": 45.6,
-        "rainDetected24h": true,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.4,
-        "forecastMaxTemp48h": -0.5,
-        "forecastWindSpeed24h": 20,
-        "forecastRain24h": false,
-        "weatherCode": 71,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 25.3,
-          "tempMin": -8,
-          "tempMax": -2,
-          "windMax": 17,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 35.9,
-          "tempMin": -8,
-          "tempMax": 0,
-          "windMax": 16,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 5.5,
-          "snowfall": 3.5,
-          "tempMin": -11,
-          "tempMax": -8,
-          "windMax": 14,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0.1,
-          "tempMin": -11,
-          "tempMax": -5,
-          "windMax": 8,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for courchevel: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
     },
     {
       "id": "meribel",
       "name": "Méribel",
-      "totalScore": 3.8,
-      "confidence": "high",
-      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
         "snow": 0,
-        "weather": 6.5,
-        "altitude": 6.2,
-        "trend": 8
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 4.3,
-        "freshSnow48h": 4.3,
-        "freshSnow72h": 4.3,
-        "temperature": -0.2,
-        "avgTemp48h": 1.7,
-        "windSpeed": 11,
-        "windGusts": 25,
-        "visibility": 2660,
-        "cloudCover": 100,
-        "freezingLevel": 1780,
-        "snowDepth": 3,
-        "snowfallForecast24h": 16.2,
-        "snowfallForecast48h": 45.8,
-        "rainDetected24h": true,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.4,
-        "forecastMaxTemp48h": -0.2,
-        "forecastWindSpeed24h": 12,
-        "forecastRain24h": false,
-        "weatherCode": 71,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 23.7,
-          "tempMin": -9,
-          "tempMax": -1,
-          "windMax": 21,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 34.6,
-          "tempMin": -7,
-          "tempMax": 0,
-          "windMax": 16,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 5.5,
-          "snowfall": 3.5,
-          "tempMin": -11,
-          "tempMax": -7,
-          "windMax": 14,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0.1,
-          "tempMin": -11,
-          "tempMax": -5,
-          "windMax": 8,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for meribel: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
     },
     {
       "id": "la-plagne",
       "name": "La Plagne",
-      "totalScore": 4.3,
-      "confidence": "high",
-      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
         "snow": 0,
-        "weather": 8,
-        "altitude": 7.1,
-        "trend": 8
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 9.7,
-        "freshSnow48h": 9.7,
-        "freshSnow72h": 9.7,
-        "temperature": -1.8,
-        "avgTemp48h": 0.5,
-        "windSpeed": 17,
-        "windGusts": 39,
-        "visibility": 2660,
-        "cloudCover": 100,
-        "freezingLevel": 1890,
-        "snowDepth": 88,
-        "snowfallForecast24h": 19,
-        "snowfallForecast48h": 57.1,
-        "rainDetected24h": true,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.7,
-        "forecastMaxTemp48h": -1.4,
-        "forecastWindSpeed24h": 30,
-        "forecastRain24h": false,
-        "weatherCode": 73,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 30.9,
-          "tempMin": -9,
-          "tempMax": -2,
-          "windMax": 31,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 35,
-          "tempMin": -8,
-          "tempMax": -1,
-          "windMax": 20,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 6.5,
-          "snowfall": 7.1,
-          "tempMin": -11,
-          "tempMax": -8,
-          "windMax": 17,
-          "summary": "Light snow",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0,
-          "tempMin": -13,
-          "tempMax": -7,
-          "windMax": 8,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for la-plagne: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
     },
     {
       "id": "les-arcs",
       "name": "Les Arcs",
-      "totalScore": 4.8,
-      "confidence": "high",
-      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
-        "snow": 1.5,
-        "weather": 7,
-        "altitude": 7.7,
-        "trend": 8
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 11.5,
-        "freshSnow48h": 11.5,
-        "freshSnow72h": 11.5,
-        "temperature": -2.3,
-        "avgTemp48h": 0.6,
-        "windSpeed": 21,
-        "windGusts": 65,
-        "visibility": 2360,
-        "cloudCover": 100,
-        "freezingLevel": 1780,
-        "snowDepth": 82,
-        "snowfallForecast24h": 20,
-        "snowfallForecast48h": 62,
-        "rainDetected24h": true,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.8,
-        "forecastMaxTemp48h": -2.3,
-        "forecastWindSpeed24h": 42,
-        "forecastRain24h": false,
-        "weatherCode": 73,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 34.2,
-          "tempMin": -8,
-          "tempMax": -2,
-          "windMax": 33,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 33.5,
-          "tempMin": -8,
-          "tempMax": -3,
-          "windMax": 26,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 5.5,
-          "snowfall": 2.5,
-          "tempMin": -11,
-          "tempMax": -8,
-          "windMax": 9,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0,
-          "tempMin": -12,
-          "tempMax": -7,
-          "windMax": 6,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for les-arcs: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
     },
     {
       "id": "tignes",
       "name": "Tignes",
-      "totalScore": 4.1,
-      "confidence": "high",
-      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
-        "snow": 0.3,
-        "weather": 7,
-        "altitude": 6.7,
-        "trend": 8
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 6.5,
-        "freshSnow48h": 6.5,
-        "freshSnow72h": 6.5,
-        "temperature": -2.1,
-        "avgTemp48h": -1,
-        "windSpeed": 22,
-        "windGusts": 34,
-        "visibility": 2480,
-        "cloudCover": 100,
-        "freezingLevel": 2030,
-        "snowDepth": 130,
-        "snowfallForecast24h": 23.7,
-        "snowfallForecast48h": 61.3,
-        "rainDetected24h": true,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.5,
-        "forecastMaxTemp48h": -1.5,
-        "forecastWindSpeed24h": 32,
-        "forecastRain24h": false,
-        "weatherCode": 86,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 31.8,
-          "tempMin": -10,
-          "tempMax": -3,
-          "windMax": 32,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 29.7,
-          "tempMin": -9,
-          "tempMax": -1,
-          "windMax": 25,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 5.5,
-          "snowfall": 2.5,
-          "tempMin": -12,
-          "tempMax": -9,
-          "windMax": 22,
-          "summary": "Very cold",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0,
-          "tempMin": -14,
-          "tempMax": -9,
-          "windMax": 13,
-          "summary": "Very cold",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for tignes: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
     },
     {
       "id": "val-disere",
       "name": "Val d'Isère",
-      "totalScore": 6.9,
-      "confidence": "high",
-      "summary": "Powder incoming — 20.3cm expected in the next 24 hours.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
-        "snow": 6.3,
-        "weather": 6.5,
-        "altitude": 8.3,
-        "trend": 8
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 4.3,
-        "freshSnow48h": 4.3,
-        "freshSnow72h": 4.3,
-        "temperature": -3.1,
-        "avgTemp48h": -3.7,
-        "windSpeed": 13,
-        "windGusts": 19,
-        "visibility": 680,
-        "cloudCover": 90,
-        "freezingLevel": 1960,
-        "snowDepth": 130,
-        "snowfallForecast24h": 20.3,
-        "snowfallForecast48h": 56.1,
-        "rainDetected24h": false,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.2,
-        "forecastMaxTemp48h": -3,
-        "forecastWindSpeed24h": 31,
-        "forecastRain24h": false,
-        "weatherCode": 85,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 30.1,
-          "tempMin": -10,
-          "tempMax": -4,
-          "windMax": 31,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 26.2,
-          "tempMin": -10,
-          "tempMax": -2,
-          "windMax": 22,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 5,
-          "snowfall": 1.2,
-          "tempMin": -14,
-          "tempMax": -10,
-          "windMax": 22,
-          "summary": "Very cold",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0,
-          "tempMin": -16,
-          "tempMax": -10,
-          "windMax": 13,
-          "summary": "Very cold",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for val-disere: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
     },
     {
       "id": "alpe-dhuez",
       "name": "Alpe d'Huez",
-      "totalScore": 7.8,
-      "confidence": "high",
-      "summary": "Fresh powder! 13.3cm overnight. Get on the slopes early.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
-        "snow": 8.8,
-        "weather": 6.5,
-        "altitude": 7.5,
-        "trend": 7
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 13.3,
-        "freshSnow48h": 13.3,
-        "freshSnow72h": 13.3,
-        "temperature": -3.2,
-        "avgTemp48h": 1.5,
-        "windSpeed": 15,
-        "windGusts": 52,
-        "visibility": 760,
-        "cloudCover": 100,
-        "freezingLevel": 1950,
-        "snowDepth": 71,
-        "snowfallForecast24h": 6.2,
-        "snowfallForecast48h": 61.7,
-        "rainDetected24h": false,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.4,
-        "forecastMaxTemp48h": -2.3,
-        "forecastWindSpeed24h": 32,
-        "forecastRain24h": false,
-        "weatherCode": 77,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 34,
-          "tempMin": -9,
-          "tempMax": -3,
-          "windMax": 32,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 52.1,
-          "tempMin": -9,
-          "tempMax": -2,
-          "windMax": 16,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 6.5,
-          "snowfall": 8.3,
-          "tempMin": -12,
-          "tempMax": -9,
-          "windMax": 19,
-          "summary": "Light snow",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0.2,
-          "tempMin": -12,
-          "tempMax": -6,
-          "windMax": 18,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for alpe-dhuez: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
     },
     {
       "id": "les-deux-alpes",
       "name": "Les 2 Alpes",
-      "totalScore": 3.5,
-      "confidence": "high",
-      "summary": "Stay home — rain at resort level has damaged the snowpack.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
         "snow": 0,
-        "weather": 5.5,
-        "altitude": 6.9,
-        "trend": 7
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 6.7,
-        "freshSnow48h": 6.7,
-        "freshSnow72h": 6.7,
-        "temperature": -0.8,
-        "avgTemp48h": 2.5,
-        "windSpeed": 7,
-        "windGusts": 23,
-        "visibility": 1820,
-        "cloudCover": 100,
-        "freezingLevel": 1710,
-        "snowDepth": 3,
-        "snowfallForecast24h": 5,
-        "snowfallForecast48h": 36.9,
-        "rainDetected24h": true,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.4,
-        "forecastMaxTemp48h": -0.3,
-        "forecastWindSpeed24h": 15,
-        "forecastRain24h": false,
-        "weatherCode": 77,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 19.2,
-          "tempMin": -9,
-          "tempMax": -1,
-          "windMax": 18,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 30.8,
-          "tempMin": -7,
-          "tempMax": 0,
-          "windMax": 15,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 5.5,
-          "snowfall": 3.3,
-          "tempMin": -11,
-          "tempMax": -7,
-          "windMax": 10,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0.1,
-          "tempMin": -11,
-          "tempMax": -5,
-          "windMax": 12,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for les-deux-alpes: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
     },
     {
       "id": "chamonix",
       "name": "Chamonix Mont-Blanc",
-      "totalScore": 7.1,
-      "confidence": "high",
-      "summary": "Light overnight snowfall (9.2cm). Top-ups on a solid base.",
+      "totalScore": 0,
+      "confidence": "low",
+      "summary": "Data unavailable — API error.",
       "subScores": {
-        "snow": 6.5,
-        "weather": 7,
-        "altitude": 7.9,
-        "trend": 8
+        "snow": 0,
+        "weather": 0,
+        "altitude": 0,
+        "trend": 0
       },
-      "rawData": {
-        "freshSnow24h": 9.2,
-        "freshSnow48h": 9.2,
-        "freshSnow72h": 9.2,
-        "temperature": -2.4,
-        "avgTemp48h": 1.3,
-        "windSpeed": 6,
-        "windGusts": 16,
-        "visibility": 760,
-        "cloudCover": 100,
-        "freezingLevel": 1710,
-        "snowDepth": 79,
-        "snowfallForecast24h": 26.7,
-        "snowfallForecast48h": 58,
-        "rainDetected24h": false,
-        "rainDetected48h": false,
-        "rainDetected72h": false,
-        "activeSnowfallRate": 0.8,
-        "forecastMaxTemp48h": -2.4,
-        "forecastWindSpeed24h": 24,
-        "forecastRain24h": false,
-        "weatherCode": 86,
-        "dataCompleteness": 1
-      },
-      "forecast": [
-        {
-          "date": "2027-01-01",
-          "estimatedScore": 8.5,
-          "snowfall": 22.6,
-          "tempMin": -8,
-          "tempMax": -3,
-          "windMax": 24,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-02",
-          "estimatedScore": 8.5,
-          "snowfall": 31.6,
-          "tempMin": -8,
-          "tempMax": -3,
-          "windMax": 14,
-          "summary": "Heavy snow",
-          "confidence": "reliable"
-        },
-        {
-          "date": "2027-01-03",
-          "estimatedScore": 6.5,
-          "snowfall": 8.2,
-          "tempMin": -11,
-          "tempMax": -8,
-          "windMax": 8,
-          "summary": "Light snow",
-          "confidence": "estimate"
-        },
-        {
-          "date": "2027-01-04",
-          "estimatedScore": 5,
-          "snowfall": 0.1,
-          "tempMin": -12,
-          "tempMax": -7,
-          "windMax": 9,
-          "summary": "Cold & dry",
-          "confidence": "estimate"
-        }
-      ]
+      "forecast": [],
+      "error": "Open-Meteo API error 429 for chamonix: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
     }
   ]
 }
